@@ -40,4 +40,35 @@ stylesheets:
             {% endfor %}
         </ul>
     </section>
+
+    {% if project.slug == "personal-portfolio" %}
+    <section class="project-activity">
+        <h3>Project Development Activity</h3>
+
+        <p>
+            Interested in how this website has evolved?
+            Explore my latest development updates and
+            view the actual changes on GitHub.
+        </p>
+
+        <div class="activity-preference" hidden>
+            <label for="compact-activity">
+                <input type="checkbox" id="compact-activity">
+                Show only the latest update
+            </label>
+        </div>
+
+        <github-project-card>
+            <p>
+                Live project activity requires JavaScript.
+                You can still explore the
+                <a href="https://github.com/mantuetr/cse134_hw6">
+                    project repository on GitHub
+                </a>.
+            </p>
+        </github-project-card>
+
+        <script src="/js/github-project-card.js" defer></script>
+    </section>
+    {% endif %}
 </article>
