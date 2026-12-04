@@ -1,0 +1,43 @@
+---
+layout: base.njk
+title: Projects
+permalink: /projects/index.html
+stylesheets:
+  - /css/projects.css
+---
+
+<section class="projects-page">
+    <div class="projects-intro">
+        <span class="section-label">MY WORK</span>
+        <h2>Selected Projects</h2>
+        <p>
+            Explore my projects in computer science, 
+            web development, and design.
+        </p>
+    </div>
+
+    <div class="projects-grid">
+        {% for project in projects %}
+        <article class="project-card">
+            <span class="project-category">
+                {{ project.category }}
+            </span>
+
+            <h3>{{ project.title }}</h3>
+
+            <p>{{ project.summary }}</p>
+
+            <ul class="project-skills">
+                {% for skill in project.skills %}
+                <li>{{ skill }}</li>
+                {% endfor %}
+            </ul>
+
+            <a class="project-link"
+               href="/projects/{{ project.slug }}/">
+                View Project &rarr;
+            </a>
+        </article>
+        {% endfor %}
+    </div>
+</section>

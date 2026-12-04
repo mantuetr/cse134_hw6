@@ -1,0 +1,41 @@
+[
+    {
+        "title": "UCSD Parking Availability Analysis",
+        "slug": "ucsd-parking-analysis",
+        "category": "Data Science",
+        "summary": "An analysis of parking availability patterns at UC San Diego.",
+        "description": "This team project explores parking availability across eight UCSD parking structures during fall quarters from 2021 to 2025. We use data cleaning, exploratory data analysis, and visualizations to understand parking patterns across different locations and times.",
+        "skills": [
+            "Python",
+            "Pandas",
+            "Data Visualization",
+            "Teamwork"
+        ]
+    },
+    {
+        "title": "Personal Portfolio Website",
+        "slug": "personal-portfolio",
+        "category": "Web Development",
+        "summary": "A responsive personal portfolio combining frontend development and UI/UX design.",
+        "description": "I designed and developed a personal portfolio to showcase my background, interests, and professional goals. The website uses Eleventy to generate static pages with reusable layouts, responsive styling, accessible navigation, and light and dark themes.",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Eleventy",
+            "UI/UX Design"
+        ]
+    },
+    {
+        "title": "Calories Control",
+        "slug": "calories-control",
+        "category": "Application Development",
+        "summary": "A JavaScript application designed to help users track their calorie intake based on the body's weight.",
+        "description": "I developed Calories Control as a computer science project using JavaScript. The project helped me practice programming fundamentals, problem-solving, and designing an application around everyday user needs.",
+        "skills": [
+            "Java",
+            "Problem Solving",
+            "Application Development"
+        ]
+    }
+]
