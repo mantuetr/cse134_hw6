@@ -1,0 +1,86 @@
+/* Preserve hidden feedback elements */
+
+.contact-card [hidden] {
+    display: none !important;
+}
+
+/* Individual field errors */
+
+.contact-card .field-error {
+    margin: 0;
+
+    color: #b42336;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+:root[data-theme="dark"] .contact-card .field-error {
+    color: #ffb4c2;
+}
+
+/* Error summary */
+
+.contact-card #error-area {
+    padding: 1rem 1.25rem;
+
+    background: #fff1f2;
+    color: #87203f;
+
+    border: 1px solid #b42336;
+    border-radius: 12px;
+}
+
+.contact-card #error-area h3 {
+    margin: 0 0 0.5rem;
+
+    color: inherit;
+    font-size: 0.95rem;
+}
+
+.contact-card #error-list {
+    margin: 0;
+    padding-left: 1.25rem;
+
+    color: inherit;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+/* Character counter */
+
+.contact-card #info-area {
+    padding: 1rem 1.25rem;
+
+    background: #e9f1ff;
+    color: #423b78;
+
+    border: 1px solid #8072c5;
+    border-radius: 12px;
+}
+
+.contact-card #info-area.near-limit {
+    background: #fff0c7;
+    border-color: #b7791f;
+    color: #754500;
+}
+
+.contact-card #info-area.at-limit {
+    background: #ffe3ec;
+    border-color: #b42336;
+    color: #87203f;
+}
+
+.contact-card #info-area h3 {
+    margin: 0 0 0.5rem;
+
+    color: inherit;
+    font-size: 0.95rem;
+}
+
+.contact-card #character-count {
+    margin: 0;
+
+    color: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+}

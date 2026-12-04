@@ -1,0 +1,331 @@
+.favorites-page {
+    width: min(1100px, calc(100% - 3rem));
+    margin: 3rem auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* Page introduction */
+
+.favorites-intro {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 0;
+    text-align: center;
+
+    animation: fadeUp 0.8s ease both;
+}
+
+.favorites-eyebrow {
+    color: var(--heading-color);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
+
+.favorites-intro h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+    color: var(--text-color);
+
+    margin: 0.5rem 0 1rem;
+}
+
+.favorites-subtitle {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: var(--heading-color);
+}
+
+.favorites-intro > p:last-child {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+/* Favorites gallery */
+
+.favorites-card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 2rem;
+}
+
+.favorite-card {
+    min-width: 0;
+    overflow: hidden;
+
+    border-radius: 24px;
+    box-shadow: var(--soft-shadow);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.favorite-card:hover {
+    transform: translateY(-5px);
+}
+
+#japanese-culture-section {
+    background: var(--pink);
+}
+
+#gumayusi-section {
+    background: var(--lavender);
+}
+
+#gumayusi-section > img {
+    object-position: center top;
+}
+
+#movies-section {
+    background: var(--sky);
+}
+
+#travel-section {
+    background: var(--green);
+}
+
+/* Card photographs */
+
+.favorite-card picture {
+    display: block;
+    overflow: hidden;
+}
+
+.favorite-card > img,
+.favorite-card picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+/* Card content */
+
+.favorite-content {
+    padding: 2rem;
+}
+
+.favorite-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--text-color);
+
+    margin: 0 0 0.5rem;
+}
+
+.favorite-content h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 3vw, 2.3rem);
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--text-color);
+
+    margin: 0 0 0.75rem;
+}
+
+.favorite-content p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.favorite-subtitle {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+}
+
+/* Japanese quotation */
+
+.favorite-content blockquote {
+    background: var(--surface-bg);
+    color: var(--text-color);
+
+    border-left: 3px solid var(--border);
+    border-radius: 0 12px 12px 0;
+
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+
+    font-size: 0.95rem;
+    line-height: 1.9;
+}
+
+/* Interest tags */
+
+.favorite-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    margin-top: 1.5rem;
+}
+
+.favorite-tags span {
+    padding: 0.35rem 0.85rem;
+
+    background: var(--surface-bg);
+    color: var(--text-color);
+    border-radius: 30px;
+
+    font-size: 0.8rem;
+}
+
+/* Expandable videos */
+
+.favorites-page .video-details {
+    margin-top: 1.5rem;
+}
+
+.favorites-page .video-details summary {
+    padding: 0.85rem 1.2rem;
+
+    background: var(--surface-bg);
+    color: var(--link-color);
+    border-radius: 12px;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background-color 0.25s ease;
+}
+
+.favorites-page .video-details summary:hover {
+    background: var(--pink);
+    color: var(--text-color);
+}
+
+.favorites-page .video-details summary:focus-visible {
+    outline: 3px solid var(--heading-color);
+    outline-offset: 4px;
+}
+
+.favorites-page .video-details[open] summary {
+    margin-bottom: 1rem;
+}
+
+.favorites-page .video-details iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+
+    border: 0;
+    border-radius: 12px;
+}
+
+.favorites-page .video-details p {
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+/* Closing message */
+
+.favorites-message {
+    padding: 3rem 2rem;
+
+    background: var(--surface-bg);
+    border-radius: 24px;
+    box-shadow: var(--soft-shadow);
+
+    text-align: center;
+}
+
+.favorites-message h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 500;
+    color: var(--heading-color);
+
+    margin: 0.5rem 0 1rem;
+}
+
+.favorites-message > p:not(.favorites-eyebrow) {
+    max-width: 650px;
+    margin: 1rem auto;
+
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.favorites-message a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.4rem;
+
+    background: var(--lavender);
+    color: var(--text-color);
+    border-radius: 30px;
+
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.favorites-message a:hover {
+    background: var(--pink);
+    transform: translateY(-3px);
+}
+
+.favorites-message a:focus-visible {
+    outline: 3px solid var(--heading-color);
+    outline-offset: 4px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .favorites-page {
+        width: calc(100% - 2rem);
+        margin: 1.5rem auto;
+        gap: 2rem;
+    }
+
+    .favorites-card-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .favorites-intro {
+        padding: 1rem 0;
+    }
+
+    .favorite-content,
+    .favorites-message {
+        padding: 1.5rem;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .favorites-intro {
+        animation: none;
+    }
+
+    .favorite-card,
+    .favorites-message a,
+    .favorites-page .video-details summary {
+        transition: none;
+    }
+
+    .favorite-card:hover,
+    .favorites-message a:hover {
+        transform: none;
+    }
+}

@@ -1,67 +1,66 @@
 ---
+layout: base.njk
+title: Home
 permalink: index.html
+stylesheets:
+  - /css/fun-fact-card.css
+  - /css/home.css
 ---
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little World of Mine | Home</title>
-    <link rel="stylesheet" href="/css/main.css">
-    <link rel="author" href="/css/about.css">
-    <link rel="stylesheet" href="/css/fun-fact-card.css">
 
-
-</head>
-<body>
-
-    <header class="site-header">
-
-        <h1>A Little World of Mine</h1>
-        
-        <nav class="navbar" aria-label="Main navigation">
-            <div class="nav-links">
-                <a href="/">Home</a>
-                <a href="/about.html">About Me</a>
-                <a href="favorites.html">I Love...</a> 
-                <a href="journey.html">My Journey</a> 
-                <a href="future.html">In the Future</a>
-                <a href="form-with-js.html">Contact Me</a>
-            </div>
-        </nav>
-
-        <script src="js/theme.js" defer></script>
-        <button type="button" id="theme-toggle" class="theme-toggle" hidden>
-            Switch to Dark Mode
-        </button>
-
-    </header>
-
-    <main>
         <section class="introduction">
             <div class="intro-text">
-                <p class="intro-label">PROFILE / 174</p>
-                <h2>
-                    Hi! I'm Lisa
-                </h2>
+                <p class="intro-label">
+                    HELLO, NICE TO MEET YOU!
+                </p>
 
-                <p>I'm a student at UCSD who loves exploring different cultures, watching movies, playing games, and traveling</p>
+                <h2>I'm Lisa Tran.</h2>
 
-                <p>This website is my personal space to share things that make me happy, the experiences that shape me, and the future I'm looking forward</p>
+                <p class="intro-tagline">
+                    Creating with curiosity,
+                    designing with purpose.
+                </p>
 
-                <a href="about.html" class="intro-button">→ About Me ←</a>
+                <p>
+                    I'm a Computer Science student at UC San Diego
+                    interested in technology, design, and creating
+                    meaningful user experiences.
+                </p>
 
+                <p>
+                    I enjoy combining creativity, problem-solving,
+                    and collaboration to turn ideas into something
+                    meaningful.
+                </p>
+
+                <ul class="intro-interests">
+                    <li>UI/UX Design</li>
+                    <li>Frontend Development</li>
+                    <li>Product Management</li>
+                </ul>
+
+                <div class="intro-actions">
+                    <a href="/journey.html" class="intro-button">
+                        Explore My Journey →
+                    </a>
+
+                    <a href="/form-with-js.html"
+                    class="intro-button secondary-button">
+                        Get in Touch
+                    </a>
+                </div>
             </div>
 
             <div class="intro-image">
-                <a href="about.html">
-                    <img src="/img/profile.jpg" alt="A personal picture" width="350">
-                </a>
-                <p>♡ LISA TRAN ♡</p>
-            </div>
-        
+                <div class="portrait-frame">
+                    <img
+                        src="/img/profile.jpg"
+                        alt="Lisa visiting the Grand Canyon"
+                        width="350"
+                    >
+                </div>
 
-            
+                <p>UC San Diego · Computer Science</p>
+            </div>
         </section>
 
         <section class="passions">
@@ -123,7 +122,7 @@ permalink: index.html
         </section>
 
 
-        <script src="js/fun-fact-card.js" defer></script>
+        <script src="/js/fun-fact-card.js" defer></script>
         <section id="fun-facts" aria-labelledby="fun-facts-heading">
 
             <h2 id="fun-facts-heading">
@@ -155,9 +154,3 @@ permalink: index.html
                 </em>
             </p>
         </section>
-    </main>
-
-    {% include "footer.njk" %}
-
-</body>
-</html>

@@ -1,0 +1,376 @@
+.future-page {
+    width: min(1100px, calc(100% - 3rem));
+    margin: 3rem auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* Page introduction */
+
+.future-intro {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 0;
+
+    text-align: center;
+
+    animation: fadeUp 0.8s ease both;
+}
+
+.future-eyebrow {
+    color: var(--heading-color);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
+
+.future-intro h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+    color: var(--text-color);
+
+    margin: 0.5rem 0 1rem;
+}
+
+.future-subtitle {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: var(--heading-color);
+}
+
+.future-intro > p:last-child {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+/* Vision board */
+
+.future-card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.future-card {
+    min-width: 0;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+
+    border-radius: 24px;
+    box-shadow: var(--soft-shadow);
+
+    transition: transform 0.3s ease;
+}
+
+.future-card:hover {
+    transform: translateY(-4px);
+}
+
+.future-card.career {
+    grid-column: 1 / -1;
+    background: var(--lavender);
+}
+
+.future-card.personal {
+    background: var(--pink);
+}
+
+.future-card.travel {
+    background: var(--sky);
+}
+
+.future-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--text-color);
+
+    margin: 0 0 0.75rem;
+}
+
+.future-card h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--text-color);
+
+    margin: 0 0 1rem;
+}
+
+.future-card h3 {
+    color: var(--text-color);
+    font-size: 1.1rem;
+}
+
+.future-card p,
+.future-card li {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+/* Career interests */
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+
+    margin-top: 2rem;
+}
+
+.career-interest {
+    min-width: 0;
+    padding: 1.5rem;
+
+    background: var(--surface-bg);
+    border-radius: 18px;
+
+    text-align: center;
+}
+
+.career-interest > span {
+    display: block;
+
+    font-size: 2.5rem;
+    color: var(--heading-color);
+}
+
+.career-interest h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--heading-color);
+
+    margin: 0.75rem 0;
+}
+
+.career-interest p {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+/* Personal goals */
+
+.goal-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+.goal-list li {
+    position: relative;
+
+    padding: 0.75rem 0 0.75rem 1.75rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.goal-list li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: var(--text-color);
+}
+
+.personal blockquote {
+    background: var(--surface-bg);
+    color: var(--text-color);
+
+    padding: 1.5rem;
+    margin: 2rem 0 0;
+    border-radius: 16px;
+
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-style: italic;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* Travel bucket list */
+
+.travel img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+
+    margin: 1.5rem 0;
+    border-radius: 16px;
+}
+
+.destination-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+
+    padding: 0;
+    list-style: none;
+}
+
+.destination-list li {
+    padding: 0.65rem 1rem;
+
+    background: var(--surface-bg);
+    border-radius: 12px;
+
+    font-size: 0.9rem;
+}
+
+/* Letter to my future self */
+
+.future-note {
+    width: 100%;
+    max-width: 850px;
+    box-sizing: border-box;
+
+    margin: 0 auto;
+    padding: clamp(2rem, 5vw, 4rem);
+
+    background: var(--surface-bg);
+    border-radius: 24px;
+    box-shadow: var(--soft-shadow);
+
+    text-align: center;
+}
+
+.letter-symbol {
+    display: block;
+    font-size: 3rem;
+    color: var(--heading-color);
+}
+
+.future-note h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 500;
+    color: var(--heading-color);
+
+    margin: 1rem 0;
+}
+
+.future-note blockquote {
+    font-family: var(--font-heading);
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    font-style: italic;
+    line-height: 1.9;
+    color: var(--text-color);
+
+    margin: 1.5rem 0;
+}
+
+.letter-signature {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--heading-color);
+
+    margin-top: 2rem;
+}
+
+/* Closing section */
+
+.future-message {
+    padding: 2rem;
+    text-align: center;
+}
+
+.future-message h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 500;
+    color: var(--heading-color);
+}
+
+.future-message p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.future-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+
+    margin-top: 2rem;
+}
+
+.future-actions a {
+    display: inline-block;
+    padding: 0.75rem 1.4rem;
+
+    background: var(--lavender);
+    color: var(--text-color);
+    border-radius: 30px;
+
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.future-actions a:hover {
+    background: var(--pink);
+    transform: translateY(-3px);
+}
+
+.future-actions a:focus-visible {
+    outline: 3px solid var(--heading-color);
+    outline-offset: 4px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+    .career-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .future-page {
+        width: calc(100% - 2rem);
+        margin: 1.5rem auto;
+        gap: 2rem;
+    }
+
+    .future-card-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .future-intro {
+        padding: 1rem 0;
+    }
+
+    .future-message {
+        padding: 1rem;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .future-intro {
+        animation: none;
+    }
+
+    .future-card,
+    .future-actions a {
+        transition: none;
+    }
+
+    .future-card:hover,
+    .future-actions a:hover {
+        transform: none;
+    }
+}

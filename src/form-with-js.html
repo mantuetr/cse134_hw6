@@ -1,0 +1,214 @@
+---
+layout: base.njk
+title: Contact Me
+permalink: form-with-js.html
+mainClass: contact-page
+stylesheets:
+  - /css/form-no-js.css
+  - /css/form-with-js.css
+---
+
+<section class="contact-heading">
+    <p class="contact-eyebrow">LET'S CONNECT</p>
+
+    <h2>Good things start with hello.</h2>
+
+    <p class="contact-subtitle">
+        Let's create something meaningful together.
+    </p>
+</section>
+
+<div class="contact-layout">
+
+    <section class="contact-intro">
+        <h2>I'd love to hear from you!</h2>
+
+        <p>
+            I'm open to internship opportunities,
+            creative collaborations, and meaningful
+            conversations.
+        </p>
+
+        <p>
+            Whether you have a question about my work
+            or simply want to connect, feel free to
+            reach out.
+        </p>
+
+        <div class="contact-links">
+
+            <article class="contact-link-card">
+                <span aria-hidden="true">✦</span>
+
+                <div>
+                    <h3>Career Opportunities</h3>
+                    <p>Internships & collaborations</p>
+                </div>
+            </article>
+
+            <article class="contact-link-card">
+                <span aria-hidden="true">⌘</span>
+
+                <div>
+                    <h3>GitHub</h3>
+
+                    <a href="https://github.com/mantuetr">
+                        Explore my work →
+                    </a>
+                </div>
+            </article>
+
+            <article class="contact-link-card">
+                <span aria-hidden="true">◎</span>
+
+                <div>
+                    <h3>Based in</h3>
+                    <p>San Diego, California</p>
+                    <p>Seattle, Washington</p>
+                </div>
+            </article>
+
+        </div>
+
+        <blockquote>
+            Every meaningful connection begins somewhere.
+        </blockquote>
+    </section>
+
+    <section class="contact-card">
+        <h2>Leave a message</h2>
+
+        <p>
+            I'd love to learn more about you.
+        </p>
+
+        <p class="contact-demo-note">
+            This form is currently a demonstration.
+            Please use sample information only.
+            Submissions are not delivered to my inbox.
+        </p>
+
+        <p id="form-instructions">
+            Fields marked with
+            <span class="required-star" aria-hidden="true">*</span>
+            are required. Name must be 1–100 characters.
+            Message must be 10–1000 characters.
+        </p>
+
+        <form action="https://httpbin.org/post" method="post">
+
+            <div class="form-group">
+                <label for="name">
+                    Your Name
+                    <span class="required-star" aria-hidden="true">*</span>
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    minlength="1"
+                    maxlength="100"
+                    placeholder="Your name"
+                    aria-describedby="form-instructions name-error"
+                    required
+                >
+
+                <p id="name-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-group">
+                <label for="email">
+                    Your Email
+                    <span class="required-star" aria-hidden="true">*</span>
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    aria-describedby="form-instructions email-error"
+                    required
+                >
+
+                <p id="email-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-group">
+                <label for="comments">
+                    Your Message
+                    <span class="required-star" aria-hidden="true">*</span>
+                </label>
+
+                <textarea
+                    id="comments"
+                    name="comments"
+                    rows="6"
+                    minlength="10"
+                    maxlength="1000"
+                    placeholder="Tell me what's on your mind..."
+                    aria-describedby="form-instructions comments-error character-count"
+                    required
+                ></textarea>
+
+                <p id="comments-error" class="field-error" hidden></p>
+            </div>
+
+            <div id="error-area"
+                 role="status"
+                 aria-live="polite"
+                 hidden>
+
+                <h3>Please correct the following:</h3>
+
+                <ul id="error-list"></ul>
+            </div>
+
+            <div id="info-area"
+                 role="status"
+                 aria-live="polite"
+                 hidden>
+
+                <h3>Message Information</h3>
+
+                <p id="character-count"></p>
+            </div>
+
+            <input
+                type="hidden"
+                name="form-errors"
+                id="form-errors"
+                value="[]"
+            >
+
+            <input
+                type="hidden"
+                name="possible_bot"
+                value="true"
+            >
+
+            <button type="submit">
+                Submit Test Message →
+            </button>
+
+        </form>
+    </section>
+
+</div>
+
+<section class="contact-message">
+    <p class="contact-eyebrow">THANK YOU FOR VISITING</p>
+
+    <h2>Until we meet again.</h2>
+
+    <p>
+        Thank you for exploring my little corner of the world.
+    </p>
+
+    <a href="/">Back to Home →</a>
+</section>
+
+<script src="/js/form.js" defer></script>
