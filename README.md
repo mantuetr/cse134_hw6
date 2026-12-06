@@ -1,5 +1,39 @@
 # cse134_hw6
 
+## Build and Preview 
+
+- This portfolio uses Eleventy as its static site generator.
+
+- Tested Node.js version: v24.15.0
+
+    * Install dependencies: npm ci
+
+    * Build the website: npm run build
+
+    * Preview the website locally: npm start
+
+- The generated website is stored in the _site/ directory.
+
+## Rebuild Checks
+
+#### Part 1
+- The shared layout is located in src/_includes/base.njk. It contains the common page structure, header, navigation, footer, and shared stylesheet references.
+- Deployed pages that use the shared layout:
+  * Homepage
+  * About Me
+  * Projects
+  * My Journey
+  * In the Future
+  * Contact Me
+
+#### Part 2
+
+- The collection source is located in src/_data/projects.json. Each project contains a title, slug, category, summary, description, and list of skills.
+- The project collection initially contained two entries:
+  * UCSD Parking Availability Analysis
+  * Personal Portfolio Website
+- I added Calories Control as the third entry by updating the structured JSON source without modifying the collection templates.
+
 ### 1. Visitor Task and Design Decisions
    
    - My portfolio is designed for recruiters, potential employers, and people who want to learn more about my background, skills, and projects. One important visitor task is exploring my technical projects and understanding my experience as a developer.
@@ -70,6 +104,8 @@
 - Before making the change, I would establish a baseline by testing successful API requests, invalid responses, network failures, and the refresh button. After refactoring, I would repeat the same tests to make sure the component still displays commit information correctly, handles errors, and allows visitors to retry without reloading the page.
 
 ### Extra Credit
+
+[Explorer Project](https://cse134-hw6.iguniesarang1704.workers.dev/project-explorer/)
 
 - In src/js/project-explorer.js, I use form.addEventListener("submit", ...) to listen for the form submission. The handler reads the selected topic, displays a loading message, and temporarily disables the submit button.
 
