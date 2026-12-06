@@ -17,9 +17,9 @@
      * src/projects-detail.njk: Generates individual project detail pages.
      * src/js/github-project-card.js: Defines the interactive Web Component.
    
-    - At build time, Eleventy combines the structured data, templates, and shared layout to generate static HTML pages in the _site directory. In the browser, the Web Component uses JavaScript and the GitHub API to retrieve recent commits and update the displayed activity without reloading the entire page.
+   - At build time, Eleventy combines the structured data, templates, and shared layout to generate static HTML pages in the _site directory. In the browser, the Web Component uses JavaScript and the GitHub API to retrieve recent commits and update the displayed activity without reloading the entire page.
     
-    - This design separates the main portfolio content from dynamic functionality, allowing visitors to access important project information even when JavaScript is disabled or the API is unavailable.
+   - This design separates the main portfolio content from dynamic functionality, allowing visitors to access important project information even when JavaScript is disabled or the API is unavailable.
 
 ### 2. Testing and Failure Recovery
    
