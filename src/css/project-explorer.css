@@ -1,0 +1,124 @@
+
+.explorer-page {
+    width: min(850px, calc(100% - 3rem));
+    margin: 3rem auto;
+}
+
+.explorer-page h2 {
+    font-size: 2rem;
+    color: var(--heading-color, var(--ink));
+    margin-bottom: 1rem;
+}
+
+.explorer-page h3 {
+    color: var(--heading-color, var(--ink));
+    margin-top: 0;
+}
+
+.explorer-page p {
+    line-height: 1.7;
+}
+
+#filter-view,
+#result-view {
+    padding: 2rem;
+    margin-top: 2rem;
+    background: var(--page-bg);
+    border: 2px solid var(--border-color, var(--border));
+    border-radius: 20px;
+}
+
+#explorer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#explorer-form label {
+    font-weight: bold;
+}
+
+#explorer-form select {
+    width: 100%;
+    padding: 0.8rem;
+    font: inherit;
+    color: var(--text-color);
+    background: var(--page-bg);
+    border: 2px solid var(--border-color, var(--border));
+    border-radius: 10px;
+}
+
+.explorer-page button {
+    padding: 0.8rem 1.5rem;
+    font: inherit;
+    font-weight: bold;
+    color: #333;
+    background: #dbd1fd;
+    border: 2px solid #7466a5;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.explorer-page button:hover {
+    background: #facbe1;
+}
+
+.explorer-page button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.explorer-page button:focus-visible,
+.explorer-page select:focus-visible,
+.explorer-page a:focus-visible {
+    outline: 3px solid var(--heading-color, var(--ink));
+    outline-offset: 4px;
+}
+
+#explorer-status {
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+#project-results {
+    display: grid;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.explorer-project-card {
+    padding: 1.5rem;
+    border: 2px solid var(--border-color, var(--border));
+    border-radius: 15px;
+}
+
+.explorer-project-card h4 {
+    margin-top: 0;
+    color: var(--heading-color, var(--ink));
+}
+
+.explorer-project-card a {
+    color: var(--heading-color, var(--ink));
+    font-weight: bold;
+}
+
+.explorer-page [hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .explorer-page {
+        width: calc(100% - 2rem);
+        margin: 2rem auto;
+    }
+
+    #filter-view,
+    #result-view {
+        padding: 1.2rem;
+    }
+
+    .explorer-page button {
+        width: 100%;
+    }
+}

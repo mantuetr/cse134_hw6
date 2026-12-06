@@ -1,0 +1,58 @@
+---
+layout: base.njk
+title: Project Explorer
+permalink: /project-explorer/
+---
+
+<section class="explorer-page">
+    <h2>Project Explorer</h2>
+    <p>Explore my projects based on your interests and technical skills.</p>
+
+    <!-- View 1: Filter form -->
+    <section id="filter-view">
+        <h3>Find My Projects</h3>
+
+        <form id="explorer-form">
+            <label for="topic">Select a project topic:</label>
+
+            <select id="topic" name="topic" required>
+                <option value="all">All Projects</option>
+                <option value="web">Web Development</option>
+                <option value="data">Data Science</option>
+                <option value="app">Application Development</option>
+                <option value="mobile">Mobile Development</option>
+            </select>
+
+            <button type="submit" id="explore-button">
+                Explore Projects
+            </button>
+        </form>
+    </section>
+
+    <!-- Loading and error messages -->
+    <p id="explorer-status" role="status" aria-live="polite"></p>
+
+    <!-- View 2: Search results -->
+    <section id="result-view" hidden>
+        <h3>Search Results</h3>
+
+        <p id="result-summary"></p>
+
+        <div id="project-results"></div>
+
+        <button type="button" id="back-button">
+            Back to Explorer
+        </button>
+    </section>
+
+    <noscript>
+        <p>
+            Project Explorer requires JavaScript.
+            You can still browse all my projects
+            <a href="/projects/">here</a>.
+        </p>
+    </noscript>
+</section>
+
+<link rel="stylesheet" href="/css/project-explorer.css">
+<script src="/js/project-explorer.js" defer></script>

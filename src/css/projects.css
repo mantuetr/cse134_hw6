@@ -217,3 +217,40 @@
     accent-color: var(--heading-color);
     cursor: pointer;
 }
+
+.project-explorer-cta {
+    padding: 1.5rem;
+    margin: 2rem 0;
+    background: var(--page-bg);
+    border: 2px solid var(--border-color, var(--border));
+    border-radius: 18px;
+}
+
+.project-explorer-cta h3 {
+    margin-top: 0;
+    color: var(--heading-color, var(--ink));
+}
+
+.project-explorer-cta p {
+    line-height: 1.7;
+}
+
+.explorer-link {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background: #dbd1fd;
+    color: #333;
+    border: 2px solid #7466a5;
+    border-radius: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.explorer-link:hover {
+    background: #facbe1;
+}
+
+.explorer-link:focus-visible {
+    outline: 3px solid var(--heading-color, var(--ink));
+    outline-offset: 4px;
+}
