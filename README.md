@@ -69,3 +69,35 @@
 - I would adopt the suggestion because it would make my code more organized and easier for another developer to modify in the future. However, I do not think this change is urgent because my current implementation already works, and the validation logic is relatively short. Adding another method also means developers would need to look in two places to understand the fetching process.
 - Before making the change, I would establish a baseline by testing successful API requests, invalid responses, network failures, and the refresh button. After refactoring, I would repeat the same tests to make sure the component still displays commit information correctly, handles errors, and allows visitors to retry without reloading the page.
 
+### Extra Credit
+
+- In src/js/project-explorer.js, I use form.addEventListener("submit", ...) to listen for the form submission. The handler reads the selected topic, displays a loading message, and temporarily disables the submit button.
+
+- I use fetch() to send a request to the course endpoint:
+
+    const response = await fetch(
+        "https://api.oq-134b.site/validate-inputs",
+        {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                inputs: {
+                    topic: topic
+                }
+            })
+        }
+    );
+
+- The request uses the POST method, specifies JSON as the content type, and converts the submitted input into a JSON string using JSON.stringify().
+
+- After receiving the response, I check response.ok to determine whether the request succeeded. I then use response.json() to read the returned data.
+
+- The returned topic is passed to showResults(validatedTopic), which loads the project data, filters the projects by category, and dynamically creates result cards using DOM methods. It hides the form view and displays the result view without reloading the page.
+
+- If no projects match the selected category, the application displays a helpful message. If the request fails, the catch block displays an error message, and the finally block re-enables the submit button so visitors can retry.
+
+- Without event.preventDefault(), the browser would perform its normal form submission behavior. Since my form does not specify a method, it would use GET by default and navigate to a URL containing the selected topic.
+
+- This would reload the page and could interrupt the asynchronous POST request. Calling preventDefault() allows JavaScript to control the submission process and update the result view without a full page reload.
